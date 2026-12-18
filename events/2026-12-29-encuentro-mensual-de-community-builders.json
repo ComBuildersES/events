@@ -6,7 +6,7 @@
   "endDate": "2026-12-29T20:00",
   "timezone": "Europe/Madrid",
   "attendanceMode": "online",
-  "status": "scheduled",
+  "status": "cancelled",
   "image": [
     {
       "url": "https://github.com/user-attachments/assets/0d72bc4f-8ec5-4525-beb7-e51ec51ed3be",
@@ -28,5 +28,6 @@
     "name": "Encuentro mensual de Community Builders",
     "url": "https://github.com/ComBuildersES/punto-de-encuentro/blob/main/CONTRIBUTING.md#encuentros-online-mensuales",
     "type": "series"
-  }
+  },
+  "updatedAt": "2026-12-18T10:38:00Z"
 }
